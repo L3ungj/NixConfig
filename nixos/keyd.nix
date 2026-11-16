@@ -6,7 +6,7 @@
       settings = {
         main = {
           # capslock -> (held) ctrl, (tap) ESC
-          capslock = "overloadt2(control, esc, 150)";
+          capslock = "overloadt2(control, esc, 200)";
         };
       };
     };

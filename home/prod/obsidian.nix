@@ -12,6 +12,10 @@
       };
     };
 
+    vaults.tmp = {
+      target = "Documents/vault_tmp";
+    };
+
     defaultSettings = {
       communityPlugins = with pkgs.obsidianPlugins; [
         obsidian-excalidraw-plugin
