@@ -76,9 +76,6 @@
   # Allow cross-compiling for aarch64
   boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
 
-  # Required by vscodium remote SSH
-  programs.nix-ld.enable = true;
-
   # Enable Waydroid for running Android apps
   virtualisation.waydroid = {
     enable = true;

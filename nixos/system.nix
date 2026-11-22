@@ -43,6 +43,13 @@
     curl
     tailscale
   ];
+
+  programs.nix-ld = {
+    enable = true;
+    libraries = with pkgs; [
+      stdenv.cc.cc
+    ];
+  };
   
   nix.settings.trusted-users = host.users;
 }
