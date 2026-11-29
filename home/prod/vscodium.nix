@@ -38,6 +38,11 @@ in {
         qt-qml
         open-remote-ssh
         vscodevim.vim
+
+        # Python
+        ms-python.python
+        detachhead.basedpyright
+        ms-toolsai.jupyter
       ];
       keybindings = [
         {
